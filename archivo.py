@@ -1,1 +1,1 @@
-print("adios mundo cruel")
+print("Hola juan")
