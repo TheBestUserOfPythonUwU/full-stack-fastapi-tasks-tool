@@ -1,1 +1,1 @@
-print("Adios juan")
+print("Adios juan mi amigo")
